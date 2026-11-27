@@ -164,7 +164,7 @@ async function queryItunes(
   country?: string,
   requirePreview = true,
 ): Promise<Song[]> {
-  const url = new URL(API_URL)
+  const url = new URL(API_URL, window.location.origin)
   url.searchParams.set('term', term)
   url.searchParams.set('media', 'music')
   url.searchParams.set('entity', 'song')
