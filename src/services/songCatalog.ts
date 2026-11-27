@@ -17,7 +17,9 @@ const shuffle = <T,>(items: T[]) => {
 
 const historicSpain = songs.historicSpain.map((song) => ({ ...song, market: 'es' as const }))
 const historicEnglish = songs.historicEnglish.map((song) => ({ ...song, market: 'en' as const }))
-const APPLE_SPAIN_RSS = 'https://rss.applemarketingtools.com/api/v2/es/music/most-played/100/songs.json'
+const APPLE_SPAIN_RSS = import.meta.env.PROD
+  ? '/api/itunes?source=chart'
+  : 'https://rss.marketingtools.apple.com/api/v2/es/music/most-played/100/songs.json'
 let currentSpainCache: CatalogSong[] | undefined
 let currentSpainRequest: Promise<CatalogSong[]> | undefined
 

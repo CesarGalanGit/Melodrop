@@ -18,7 +18,7 @@ interface ITunesResponse {
   errorMessage?: string
 }
 
-const API_URL = 'https://itunes.apple.com/search'
+const API_URL = import.meta.env.PROD ? '/api/itunes' : 'https://itunes.apple.com/search'
 // Blocked terms in English and Spanish to avoid non-studio versions
 const BLOCKED_TERMS = /\b(karaoke|instrumental|remix|tribute|cover|8d audio|slowed|sped up|version|live|en vivo|directo|acustico|acústico)\b/i
 const CACHE_TTL_MS = 10 * 60 * 1000
