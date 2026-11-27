@@ -22,8 +22,7 @@ export function AudioVisualizerPlayer({
   return (
     <section className="player-panel" aria-label="Reproductor de preview">
       <div className="player-heading">
-        <span className="live-dot" />
-        {isPlaying && <span>SONANDO AHORA</span>}
+        <span>{isPlaying ? 'REPRODUCIENDO' : 'CANAL DE AUDIO'}</span>
         <span className="turn-label">INTENTO {currentTurn + 1} / 6</span>
       </div>
       <div className={`visualizer ${isPlaying ? 'is-playing' : ''}`} aria-hidden="true">
@@ -43,8 +42,8 @@ export function AudioVisualizerPlayer({
         </button>
         <div className="playback-readout">
           <div className="time-row">
-            <span>{isReady ? `${currentTime.toFixed(1)}s` : 'Cargando preview'}</span>
-            <span>{limit.toFixed(1)}s</span>
+            <span>{isReady ? `TIEMPO ${currentTime.toFixed(1)}s` : 'CARGANDO'}</span>
+            <span>LÍMITE {limit.toFixed(1)}s</span>
           </div>
           <div className="time-track"><span style={{ width: `${progress}%` }} /></div>
         </div>

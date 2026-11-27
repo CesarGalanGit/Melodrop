@@ -13,12 +13,6 @@ import { useGameState } from './hooks/useGameState'
 import { TURN_DURATIONS } from './types/music'
 
 const HELP_KEY = 'melodrop:seen-help:v1'
-const MODE_LABELS = {
-  'current-es': 'actualidad urbana',
-  'historic-es': 'históricas España',
-  'historic-en': 'históricas en inglés',
-  'historic-mixed': 'históricas mixtas',
-} as const
 
 function App() {
   const game = useGameState()
@@ -51,13 +45,15 @@ function App() {
   return (
     <main className="app-shell">
       <Header onShowHelp={() => setShowHelp(true)} onShowSettings={() => setShowSettings(true)} onShowStats={() => setShowStats(true)} />
-      <div className="ambient-orb orb-one" aria-hidden="true" />
-      <div className="ambient-orb orb-two" aria-hidden="true" />
-      <section className="game-frame">
+      <section className="game-console">
+        <div className="console-ruler" aria-hidden="true">
+          <span>MD-01</span>
+          <i />
+          <span>PLAY MODE</span>
+        </div>
+        <div className="game-frame">
         <div className="game-intro">
-            <p>Ronda sin límites · {MODE_LABELS[game.mode]}</p>
-          <h1>¿La reconoces<br /><em>en un segundo?</em></h1>
-          <span>6 oportunidades. Cero pistas visuales.</span>
+          <h1>IDENTIFICA<br /><em>LA PISTA</em></h1>
         </div>
 
         {game.status === 'loading' && (
@@ -88,7 +84,7 @@ function App() {
             />
             <GuessInput disabled={isFinished} onSubmit={(guess) => { audio.stop(); game.submitGuess(guess) }} />
             <div className="turn-action">
-              <span>¿Necesitas un poco más?</span>
+              <span>AMPLIAR MUESTRA</span>
               <button type="button" onClick={() => { audio.stop(); game.skip() }} disabled={isFinished}>
                 <SkipForward size={18} />Saltar <b>(+{game.currentTurn < 5 ? TURN_DURATIONS[game.currentTurn + 1] - TURN_DURATIONS[game.currentTurn] : 0}s)</b>
               </button>
@@ -96,8 +92,8 @@ function App() {
             <AttemptList attempts={game.attempts} activeTurn={game.currentTurn} />
           </div>
         )}
+        </div>
       </section>
-      <footer>Los previews y metadatos proceden de iTunes Search API. Melodrop no está afiliada a ninguna marca musical.</footer>
       <HowToPlayModal isOpen={showHelp} onClose={closeHelp} />
       <StatsModal isOpen={showStats} stats={game.stats} onClose={() => setShowStats(false)} />
       <SettingsFilter

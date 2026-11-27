@@ -45,8 +45,8 @@ export function ResultModal({ song, status, attemptsUsed, onClose, onNext }: Res
       <section className={`modal result-modal ${won ? 'won' : 'lost'}`} role="dialog" aria-modal="true" aria-labelledby="result-title">
         <button className="modal-close" type="button" onClick={onClose} aria-label="Cerrar resultado"><X size={20} /></button>
         <div className="result-copy">
-          <span className="result-chip">{won ? 'EL OÍDO LO SABÍA' : 'LA PRÓXIMA CAE'}</span>
-          <h2 id="result-title">{won ? '¡La encontraste!' : 'Era esta canción'}</h2>
+          <span className="result-chip">{won ? 'SEÑAL IDENTIFICADA' : 'SEÑAL REVELADA'}</span>
+          <h2 id="result-title">{won ? 'IDENTIFICADA' : 'PISTA COMPLETA'}</h2>
           <p>{won ? `La reconociste en ${attemptsUsed} intento${attemptsUsed === 1 ? '' : 's'}.` : 'Escucha el preview completo y vuelve a intentarlo.'}</p>
         </div>
         <div className="reveal">

@@ -52,7 +52,7 @@ export function GuessInput({ disabled, onSubmit }: GuessInputProps) {
 
   return (
     <section className="guess-section" aria-label="Enviar una respuesta">
-      <label htmlFor="song-search">¿Qué canción es?</label>
+      <label htmlFor="song-search">REGISTRA LA PISTA</label>
       <div className="search-shell">
         <Search aria-hidden="true" size={20} />
         <input
@@ -64,7 +64,7 @@ export function GuessInput({ disabled, onSubmit }: GuessInputProps) {
           onKeyDown={(event) => {
             if (event.key === 'Enter' && results[0]) choose(results[0])
           }}
-          placeholder="Busca por título o artista"
+          placeholder="TÍTULO / ARTISTA"
         />
         {isLoading && <LoaderCircle className="spin" aria-label="Buscando" size={19} />}
         {!isLoading && query && (

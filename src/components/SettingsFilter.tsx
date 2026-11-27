@@ -21,7 +21,7 @@ export function SettingsFilter({ isOpen, mode, onClose, onChange }: SettingsFilt
   return (
     <div className="modal-backdrop" role="presentation" onMouseDown={onClose}>
       <aside className="settings-sheet" role="dialog" aria-modal="true" aria-label="Ajustes de partida" onMouseDown={(event) => event.stopPropagation()}>
-        <div className="sheet-title"><span className="sheet-icon"><Languages size={19} /></span><div><h2>Elige tu ronda</h2><p>El cambio carga una canción nueva.</p></div></div>
+        <div className="sheet-title"><span className="sheet-icon"><Languages size={19} /></span><div><p>FUENTE DE PISTAS</p><h2>CONFIGURACIÓN</h2></div></div>
         <div className="mode-options">
           {OPTIONS.map((option) => (
             <button key={option.value} type="button" onClick={() => onChange(option.value)} className={mode === option.value ? 'selected' : ''}>
@@ -31,7 +31,7 @@ export function SettingsFilter({ isOpen, mode, onClose, onChange }: SettingsFilt
             </button>
           ))}
         </div>
-        <button type="button" className="settings-confirm" onClick={onClose}>Listo</button>
+        <button type="button" className="settings-confirm" onClick={onClose}>CONFIRMAR</button>
       </aside>
     </div>
   )

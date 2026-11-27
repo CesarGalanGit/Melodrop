@@ -1,1742 +1,634 @@
 {
   "historicSpain": [
-    {
-      "title": "La chica de ayer",
-      "artist": "Nacha Pop"
-    },
-    {
-      "title": "Devuélveme a mi chica",
-      "artist": "Hombres G"
-    },
-    {
-      "title": "A quién le importa",
-      "artist": "Alaska y Dinarama"
-    },
-    {
-      "title": "No dudaría",
-      "artist": "Antonio Flores"
-    },
-    {
-      "title": "Sufre mamón",
-      "artist": "Hombres G"
-    },
-    {
-      "title": "Lobo-hombre en París",
-      "artist": "La Unión"
-    },
-    {
-      "title": "La fuerza del destino",
-      "artist": "Mecano"
-    },
-    {
-      "title": "Hijo de la luna",
-      "artist": "Mecano"
-    },
-    {
-      "title": "Entre dos tierras",
-      "artist": "Héroes del Silencio"
-    },
-    {
-      "title": "Insurrección",
-      "artist": "El Último de la Fila"
-    },
-    {
-      "title": "20 de abril",
-      "artist": "Celtas Cortos"
-    },
-    {
-      "title": "El 28",
-      "artist": "La Unión"
-    },
-    {
-      "title": "El sitio de mi recreo",
-      "artist": "Antonio Vega"
-    },
-    {
-      "title": "La flaca",
-      "artist": "Jarabe de Palo"
-    },
-    {
-      "title": "Corazón partío",
-      "artist": "Alejandro Sanz"
-    },
-    {
-      "title": "Ave María",
-      "artist": "David Bisbal"
-    },
-    {
-      "title": "Rosas",
-      "artist": "La Oreja de Van Gogh"
-    },
-    {
-      "title": "Puedes contar conmigo",
-      "artist": "La Oreja de Van Gogh"
-    },
-    {
-      "title": "Zapatillas",
-      "artist": "El Canto del Loco"
-    },
-    {
-      "title": "Besos",
-      "artist": "El Canto del Loco"
-    },
-    {
-      "title": "Antes de que cuente diez",
-      "artist": "Fito & Fitipaldis"
-    },
-    {
-      "title": "Soldadito marinero",
-      "artist": "Fito & Fitipaldis"
-    },
-    {
-      "title": "La raja de tu falda",
-      "artist": "Estopa"
-    },
-    {
-      "title": "Como Camarón",
-      "artist": "Estopa"
-    },
-    {
-      "title": "A Dios le pido",
-      "artist": "Álex Ubago"
-    },
-    {
-      "title": "Nada fue un error",
-      "artist": "Coti"
-    },
-    {
-      "title": "Por la boca vive el pez",
-      "artist": "Fito & Fitipaldis"
-    },
-    {
-      "title": "Me gustas tú",
-      "artist": "Manu Chao"
-    },
-    {
-      "title": "Princesas",
-      "artist": "Pereza"
-    },
-    {
-      "title": "Vivir así es morir de amor",
-      "artist": "Camilo Sesto"
-    },
-    {
-      "title": "Bailando",
-      "artist": "Enrique Iglesias"
-    },
-    {
-      "title": "Danza kuduro",
-      "artist": "Don Omar"
-    },
-    {
-      "title": "Colgando en tus manos",
-      "artist": "Carlos Baute"
-    },
-    {
-      "title": "El mismo sol",
-      "artist": "Álvaro Soler"
-    },
-    {
-      "title": "La cintura",
-      "artist": "Álvaro Soler"
-    },
-    {
-      "title": "La bicicleta",
-      "artist": "Carlos Vives & Shakira"
-    },
-    {
-      "title": "Sofía",
-      "artist": "Álvaro Soler"
-    },
-    {
-      "title": "El perdón",
-      "artist": "Nicky Jam & Enrique Iglesias"
-    },
-    {
-      "title": "La gozadera",
-      "artist": "Gente de Zona & Marc Anthony"
-    },
-    {
-      "title": "Despacito",
-      "artist": "Luis Fonsi"
-    },
-    {
-      "title": "Felices los 4",
-      "artist": "Maluma"
-    },
-    {
-      "title": "Lo malo",
-      "artist": "Aitana & Ana Guerra"
-    },
-    {
-      "title": "Malamente",
-      "artist": "ROSALÍA"
-    },
-    {
-      "title": "Con altura",
-      "artist": "ROSALÍA & J Balvin"
-    },
-    {
-      "title": "Pienso en tu mirá",
-      "artist": "ROSALÍA"
-    },
-    {
-      "title": "Nochentera",
-      "artist": "Vicco"
-    },
-    {
-      "title": "Todo contigo",
-      "artist": "Álvaro de Luna"
-    },
-    {
-      "title": "Tú me dejaste de querer",
-      "artist": "C. Tangana"
-    },
-    {
-      "title": "Quédate",
-      "artist": "Quevedo & Bizarrap"
-    },
-    {
-      "title": "El fin del mundo",
-      "artist": "La La Love You"
-    },
-    {
-      "title": "Un beso de improviso",
-      "artist": "Ana Mena"
-    },
-    {
-      "title": "Eres tú",
-      "artist": "Mocedades"
-    },
-    {
-      "title": "Mediterráneo",
-      "artist": "Joan Manuel Serrat"
-    },
-    {
-      "title": "Y nos dieron las diez",
-      "artist": "Joaquín Sabina"
-    },
-    {
-      "title": "No controles",
-      "artist": "Olé Olé"
-    },
-    {
-      "title": "Salta",
-      "artist": "Tequila"
-    },
-    {
-      "title": "Santa Lucía",
-      "artist": "Miguel Ríos"
-    },
-    {
-      "title": "Bienvenidos",
-      "artist": "Miguel Ríos"
-    },
-    {
-      "title": "Chiquilla",
-      "artist": "Seguridad Social"
-    },
-    {
-      "title": "Cien gaviotas",
-      "artist": "Duncan Dhu"
-    },
-    {
-      "title": "Sabor de amor",
-      "artist": "Danza Invisible"
-    },
-    {
-      "title": "El roce de tu cuerpo",
-      "artist": "Platero y Tú"
-    },
-    {
-      "title": "La casa por el tejado",
-      "artist": "Fito & Fitipaldis"
-    },
-    {
-      "title": "Salir",
-      "artist": "Extremoduro"
-    },
-    {
-      "title": "La vereda de la puerta de atrás",
-      "artist": "Extremoduro"
-    },
-    {
-      "title": "Déjame",
-      "artist": "Los Secretos"
-    },
-    {
-      "title": "Pero a tu lado",
-      "artist": "Los Secretos"
-    },
-    {
-      "title": "Sin documentos",
-      "artist": "Los Rodríguez"
-    },
-    {
-      "title": "Cadillac solitario",
-      "artist": "Loquillo"
-    },
-    {
-      "title": "Quédate a dormir",
-      "artist": "La Habitación Roja"
-    },
-    {
-      "title": "Copenhague",
-      "artist": "Vetusta Morla"
-    },
-    {
-      "title": "Bonito",
-      "artist": "Jarabe de Palo"
-    },
-    {
-      "title": "Grita",
-      "artist": "Jarabe de Palo"
-    },
-    {
-      "title": "Mi realidad",
-      "artist": "Lori Meyers"
-    },
-    {
-      "title": "Lady Madrid",
-      "artist": "Pereza"
-    },
-    {
-      "title": "Tenía tanto que darte",
-      "artist": "Nena Daconte"
-    },
-    {
-      "title": "El secreto de las tortugas",
-      "artist": "Maldita Nerea"
-    },
-    {
-      "title": "Peter Pan",
-      "artist": "El Canto del Loco"
-    },
-    {
-      "title": "Yo quiero bailar",
-      "artist": "Sonia y Selena"
-    },
-    {
-      "title": "Aserejé",
-      "artist": "Las Ketchup"
-    },
-    {
-      "title": "Dile al sol",
-      "artist": "La Oreja de Van Gogh"
-    },
-    {
-      "title": "La playa",
-      "artist": "La Oreja de Van Gogh"
-    },
-    {
-      "title": "No hay nadie como tú",
-      "artist": "Calle 13 & Café Tacvba"
-    },
-    {
-      "title": "Vente pa' ca",
-      "artist": "Ricky Martin & Maluma"
-    },
-    {
-      "title": "Mi gente",
-      "artist": "J Balvin & Willy William"
-    },
-    {
-      "title": "Taki Taki",
-      "artist": "DJ Snake, Selena Gomez, Ozuna & Cardi B"
-    },
-    {
-      "title": "China",
-      "artist": "Anuel AA, Daddy Yankee, KAROL G, Ozuna & J Balvin"
-    },
-    {
-      "title": "Qué Pretendes",
-      "artist": "J Balvin & Ozuna"
-    },
-    {
-      "title": "Con Calma",
-      "artist": "Daddy Yankee & Snow"
-    },
-    {
-      "title": "Escuela de calor",
-      "artist": "Radio Futura"
-    },
-    {
-      "title": "Enamorado de la moda juvenil",
-      "artist": "Radio Futura"
-    },
-    {
-      "title": "La estatua del jardín botánico",
-      "artist": "Radio Futura"
-    },
-    {
-      "title": "Mil calles llevan hacia ti",
-      "artist": "La Guardia"
-    },
-    {
-      "title": "Cuando brille el sol",
-      "artist": "La Guardia"
-    },
-    {
-      "title": "Al calor del amor en un bar",
-      "artist": "Gabinete Caligari"
-    },
-    {
-      "title": "Veneno en la piel",
-      "artist": "Radio Futura"
-    },
-    {
-      "title": "La negra flor",
-      "artist": "Radio Futura"
-    },
-    {
-      "title": "Agradecido",
-      "artist": "Rosendo"
-    },
-    {
-      "title": "Maneras de vivir",
-      "artist": "Leño"
-    },
-    {
-      "title": "El límite",
-      "artist": "La Frontera"
-    },
-    {
-      "title": "Pongamos que hablo de Madrid",
-      "artist": "Joaquín Sabina"
-    },
-    {
-      "title": "19 días y 500 noches",
-      "artist": "Joaquín Sabina"
-    },
-    {
-      "title": "Y sin embargo",
-      "artist": "Joaquín Sabina"
-    },
-    {
-      "title": "No me importa nada",
-      "artist": "Luz Casal"
-    },
-    {
-      "title": "Piensa en mí",
-      "artist": "Luz Casal"
-    },
-    {
-      "title": "Un año más",
-      "artist": "Mecano"
-    },
-    {
-      "title": "Me cuesta tanto olvidarte",
-      "artist": "Mecano"
-    },
-    {
-      "title": "Cruz de navajas",
-      "artist": "Mecano"
-    },
-    {
-      "title": "Mujer contra mujer",
-      "artist": "Mecano"
-    },
-    {
-      "title": "El 7 de septiembre",
-      "artist": "Mecano"
-    },
-    {
-      "title": "Bailar pegados",
-      "artist": "Sergio Dalma"
-    },
-    {
-      "title": "Amores de barra",
-      "artist": "Ella Baila Sola"
-    },
-    {
-      "title": "Lo echamos a suertes",
-      "artist": "Ella Baila Sola"
-    },
-    {
-      "title": "Estoy aquí",
-      "artist": "Shakira"
-    },
-    {
-      "title": "Antología",
-      "artist": "Shakira"
-    },
-    {
-      "title": "Rayando el sol",
-      "artist": "Maná"
-    },
-    {
-      "title": "Oye mi amor",
-      "artist": "Maná"
-    },
-    {
-      "title": "La camisa negra",
-      "artist": "Juanes"
-    },
-    {
-      "title": "A gritos de esperanza",
-      "artist": "Álex Ubago"
-    },
-    {
-      "title": "Me muero",
-      "artist": "La Quinta Estación"
-    },
-    {
-      "title": "El sol no regresa",
-      "artist": "La Quinta Estación"
-    },
-    {
-      "title": "Limón y sal",
-      "artist": "Julieta Venegas"
-    },
-    {
-      "title": "Andar conmigo",
-      "artist": "Julieta Venegas"
-    },
-    {
-      "title": "Mientes",
-      "artist": "Camila"
-    },
-    {
-      "title": "Todo cambió",
-      "artist": "Camila"
-    },
-    {
-      "title": "Llamado de emergencia",
-      "artist": "Daddy Yankee"
-    },
-    {
-      "title": "Gasolina",
-      "artist": "Daddy Yankee"
-    },
-    {
-      "title": "Lo que pasó, pasó",
-      "artist": "Daddy Yankee"
-    },
-    {
-      "title": "Rakata",
-      "artist": "Wisin & Yandel"
-    },
-    {
-      "title": "Abusadora",
-      "artist": "Wisin & Yandel"
-    },
-    {
-      "title": "Dile",
-      "artist": "Don Omar"
-    },
-    {
-      "title": "Pobre diabla",
-      "artist": "Don Omar"
-    },
-    {
-      "title": "Salió el sol",
-      "artist": "Don Omar"
-    },
-    {
-      "title": "Sexy movimiento",
-      "artist": "Wisin & Yandel"
-    },
-    {
-      "title": "El amor",
-      "artist": "Tito El Bambino"
-    },
-    {
-      "title": "Noche de entierro",
-      "artist": "Daddy Yankee, Wisin & Yandel, Héctor el Father, Zion, Lennox & Tony Tun Tun"
-    },
-    {
-      "title": "Darte un beso",
-      "artist": "Prince Royce"
-    },
-    {
-      "title": "Obsesión",
-      "artist": "Aventura"
-    },
-    {
-      "title": "Ella y yo",
-      "artist": "Aventura & Don Omar"
-    },
-    {
-      "title": "Bachata en Fukuoka",
-      "artist": "Juan Luis Guerra 4.40"
-    },
-    {
-      "title": "Waka Waka",
-      "artist": "Shakira"
-    },
-    {
-      "title": "Loba",
-      "artist": "Shakira"
-    },
-    {
-      "title": "Rabiosa",
-      "artist": "Shakira"
-    },
-    {
-      "title": "Taboo",
-      "artist": "Don Omar"
-    },
-    {
-      "title": "Bonita",
-      "artist": "J Balvin & Jowell & Randy"
-    },
-    {
-      "title": "Travesuras",
-      "artist": "Nicky Jam"
-    },
-    {
-      "title": "Hasta el amanecer",
-      "artist": "Nicky Jam"
-    },
-    {
-      "title": "Te boté",
-      "artist": "Nio Garcia, Casper Magico, Darell, Ozuna, Bad Bunny & Nicky Jam"
-    },
-    {
-      "title": "X",
-      "artist": "Nicky Jam & J Balvin"
-    },
-    {
-      "title": "Criminal",
-      "artist": "Natti Natasha & Ozuna"
-    },
-    {
-      "title": "Me rehúso",
-      "artist": "Danny Ocean"
-    },
-    {
-      "title": "Robarte un beso",
-      "artist": "Carlos Vives & Sebastián Yatra"
-    },
-    {
-      "title": "Chantaje",
-      "artist": "Shakira & Maluma"
-    },
-    {
-      "title": "El anillo",
-      "artist": "Jennifer Lopez"
-    },
-    {
-      "title": "Súbeme la radio",
-      "artist": "Enrique Iglesias"
-    },
-    {
-      "title": "Borro Cassette",
-      "artist": "Maluma"
-    },
-    {
-      "title": "Cuatro babys",
-      "artist": "Maluma"
-    },
-    {
-      "title": "Hawái",
-      "artist": "Maluma"
-    },
-    {
-      "title": "Mayores",
-      "artist": "Becky G & Bad Bunny"
-    },
-    {
-      "title": "Sin Pijama",
-      "artist": "Becky G & Natti Natasha"
-    },
-    {
-      "title": "Tusa",
-      "artist": "KAROL G & Nicki Minaj"
-    },
-    {
-      "title": "Bichota",
-      "artist": "KAROL G"
-    },
-    {
-      "title": "Provenza",
-      "artist": "KAROL G"
-    },
-    {
-      "title": "Secreto",
-      "artist": "Anuel AA & KAROL G"
-    },
-    {
-      "title": "Adicto",
-      "artist": "Tainy, Anuel AA & Ozuna"
-    },
-    {
-      "title": "Amorfoda",
-      "artist": "Bad Bunny"
-    },
-    {
-      "title": "Callaíta",
-      "artist": "Bad Bunny & Tainy"
-    },
-    {
-      "title": "Safaera",
-      "artist": "Bad Bunny, Jowell & Randy & Ñengo Flow"
-    },
-    {
-      "title": "Yo Perreo Sola",
-      "artist": "Bad Bunny"
-    },
-    {
-      "title": "Dakiti",
-      "artist": "Bad Bunny & Jhay Cortez"
-    },
-    {
-      "title": "La canción",
-      "artist": "J Balvin & Bad Bunny"
-    },
-    {
-      "title": "Qué más pues?",
-      "artist": "J Balvin & Maria Becerra"
-    },
-    {
-      "title": "Una vez",
-      "artist": "Bad Bunny & Mora"
-    },
-    {
-      "title": "La Jeepeta",
-      "artist": "Nio Garcia, Anuel AA, Myke Towers, Brray & Juanka"
-    },
-    {
-      "title": "La curiosidad",
-      "artist": "Jay Wheeler & Myke Towers"
-    },
-    {
-      "title": "La nota",
-      "artist": "Manuel Turizo, Rauw Alejandro & Myke Towers"
-    },
-    {
-      "title": "Todo de ti",
-      "artist": "Rauw Alejandro"
-    },
-    {
-      "title": "Desenfocao'",
-      "artist": "Rauw Alejandro"
-    },
-    {
-      "title": "Pepas",
-      "artist": "Farruko"
-    },
-    {
-      "title": "Yonaguni",
-      "artist": "Bad Bunny"
-    },
-    {
-      "title": "BEBÉ",
-      "artist": "Camilo & El Alfa"
-    },
-    {
-      "title": "Pareja del año",
-      "artist": "Sebastián Yatra & Myke Towers"
-    },
-    {
-      "title": "Tacones rojos",
-      "artist": "Sebastián Yatra"
-    },
-    {
-      "title": "Ojos marrones",
-      "artist": "Lasso"
-    },
-    {
-      "title": "MAMIII",
-      "artist": "Becky G & KAROL G"
-    },
-    {
-      "title": "TQG",
-      "artist": "KAROL G & Shakira"
-    },
-    {
-      "title": "Shakira: Bzrp Music Sessions, Vol. 53",
-      "artist": "Bizarrap & Shakira"
-    },
-    {
-      "title": "Bzrp Music Sessions, Vol. 52",
-      "artist": "Bizarrap & Quevedo"
-    },
-    {
-      "title": "Columbia",
-      "artist": "Quevedo"
-    },
-    {
-      "title": "Playa del Inglés",
-      "artist": "Quevedo & Myke Towers"
-    },
-    {
-      "title": "Punto G",
-      "artist": "Quevedo"
-    },
-    {
-      "title": "LALA",
-      "artist": "Myke Towers"
-    },
-    {
-      "title": "La falda",
-      "artist": "Myke Towers"
-    },
-    {
-      "title": "Un beso y una flor",
-      "artist": "Nino Bravo"
-    },
-    {
-      "title": "Libre",
-      "artist": "Nino Bravo"
-    },
-    {
-      "title": "Resistiré",
-      "artist": "Dúo Dinámico"
-    },
-    {
-      "title": "Mi gran noche",
-      "artist": "Raphael"
-    },
-    {
-      "title": "El rey",
-      "artist": "José Alfredo Jiménez"
-    },
-    {
-      "title": "La incondicional",
-      "artist": "Luis Miguel"
-    },
-    {
-      "title": "Ahora te puedes marchar",
-      "artist": "Luis Miguel"
-    },
-    {
-      "title": "Suave",
-      "artist": "Luis Miguel"
-    },
-    {
-      "title": "Vivir lo nuestro",
-      "artist": "Marc Anthony & La India"
-    },
-    {
-      "title": "Valió la pena",
-      "artist": "Marc Anthony"
-    },
-    {
-      "title": "La vida es un carnaval",
-      "artist": "Celia Cruz"
-    },
-    {
-      "title": "La bilirrubina",
-      "artist": "Juan Luis Guerra 4.40"
-    },
-    {
-      "title": "Frío",
-      "artist": "Ricky Martin & Wisin & Yandel"
-    },
-    {
-      "title": "Livin' la Vida Loca",
-      "artist": "Ricky Martin"
-    },
-    {
-      "title": "María",
-      "artist": "Ricky Martin"
-    },
-    {
-      "title": "Torero",
-      "artist": "Chayanne"
-    },
-    {
-      "title": "Dejaría todo",
-      "artist": "Chayanne"
-    },
-    {
-      "title": "A puro dolor",
-      "artist": "Son by Four"
-    },
-    {
-      "title": "Baila esta cumbia",
-      "artist": "Selena"
-    },
-    {
-      "title": "Como la flor",
-      "artist": "Selena"
-    },
-    {
-      "title": "La carencia",
-      "artist": "Panteón Rococó"
-    },
-    {
-      "title": "Eres",
-      "artist": "Café Tacvba"
-    },
-    {
-      "title": "Lamento boliviano",
-      "artist": "Enanitos Verdes"
-    },
-    {
-      "title": "Matador",
-      "artist": "Los Fabulosos Cadillacs"
-    }
+    { "title": "La chica de ayer", "artist": "Nacha Pop" },
+    { "title": "Devuélveme a mi chica", "artist": "Hombres G" },
+    { "title": "A quién le importa", "artist": "Alaska y Dinarama" },
+    { "title": "No dudaría", "artist": "Antonio Flores" },
+    { "title": "Sufre mamón", "artist": "Hombres G" },
+    { "title": "Lobo-hombre en París", "artist": "La Unión" },
+    { "title": "La fuerza del destino", "artist": "Mecano" },
+    { "title": "Hijo de la luna", "artist": "Mecano" },
+    { "title": "Entre dos tierras", "artist": "Héroes del Silencio" },
+    { "title": "Insurrección", "artist": "El Último de la Fila" },
+    { "title": "20 de abril", "artist": "Celtas Cortos" },
+    { "title": "El sitio de mi recreo", "artist": "Antonio Vega" },
+    { "title": "La flaca", "artist": "Jarabe de Palo" },
+    { "title": "Corazón partío", "artist": "Alejandro Sanz" },
+    { "title": "Ave María", "artist": "David Bisbal" },
+    { "title": "Rosas", "artist": "La Oreja de Van Gogh" },
+    { "title": "Puedes contar conmigo", "artist": "La Oreja de Van Gogh" },
+    { "title": "Zapatillas", "artist": "El Canto del Loco" },
+    { "title": "Besos", "artist": "El Canto del Loco" },
+    { "title": "Antes de que cuente diez", "artist": "Fito & Fitipaldis" },
+    { "title": "Soldadito marinero", "artist": "Fito & Fitipaldis" },
+    { "title": "La raja de tu falda", "artist": "Estopa" },
+    { "title": "Como Camarón", "artist": "Estopa" },
+    { "title": "A Dios le pido", "artist": "Juanes" },
+    { "title": "Nada fue un error", "artist": "Coti" },
+    { "title": "Por la boca vive el pez", "artist": "Fito & Fitipaldis" },
+    { "title": "Me gustas tú", "artist": "Manu Chao" },
+    { "title": "Princesas", "artist": "Pereza" },
+    { "title": "Vivir así es morir de amor", "artist": "Camilo Sesto" },
+    { "title": "Bailando", "artist": "Enrique Iglesias" },
+    { "title": "Danza kuduro", "artist": "Don Omar" },
+    { "title": "Colgando en tus manos", "artist": "Carlos Baute" },
+    { "title": "El mismo sol", "artist": "Álvaro Soler" },
+    { "title": "La cintura", "artist": "Álvaro Soler" },
+    { "title": "La bicicleta", "artist": "Carlos Vives & Shakira" },
+    { "title": "Sofía", "artist": "Álvaro Soler" },
+    { "title": "El perdón", "artist": "Nicky Jam & Enrique Iglesias" },
+    { "title": "La gozadera", "artist": "Gente de Zona & Marc Anthony" },
+    { "title": "Despacito", "artist": "Luis Fonsi" },
+    { "title": "Felices los 4", "artist": "Maluma" },
+    { "title": "Lo malo", "artist": "Aitana & Ana Guerra" },
+    { "title": "Malamente", "artist": "ROSALÍA" },
+    { "title": "Con altura", "artist": "ROSALÍA & J Balvin" },
+    { "title": "Pienso en tu mirá", "artist": "ROSALÍA" },
+    { "title": "Nochentera", "artist": "Vicco" },
+    { "title": "Todo contigo", "artist": "Álvaro de Luna" },
+    { "title": "Tú me dejaste de querer", "artist": "C. Tangana" },
+    { "title": "Quédate", "artist": "Quevedo & Bizarrap" },
+    { "title": "El fin del mundo", "artist": "La La Love You" },
+    { "title": "Eres tú", "artist": "Mocedades" },
+    { "title": "Mediterráneo", "artist": "Joan Manuel Serrat" },
+    { "title": "Y nos dieron las diez", "artist": "Joaquín Sabina" },
+    { "title": "No controles", "artist": "Olé Olé" },
+    { "title": "Salta", "artist": "Tequila" },
+    { "title": "Santa Lucía", "artist": "Miguel Ríos" },
+    { "title": "Bienvenidos", "artist": "Miguel Ríos" },
+    { "title": "Chiquilla", "artist": "Seguridad Social" },
+    { "title": "Cien gaviotas", "artist": "Duncan Dhu" },
+    { "title": "Sabor de amor", "artist": "Danza Invisible" },
+    { "title": "El roce de tu cuerpo", "artist": "Platero y Tú" },
+    { "title": "La casa por el tejado", "artist": "Fito & Fitipaldis" },
+    { "title": "Salir", "artist": "Extremoduro" },
+    { "title": "La vereda de la puerta de atrás", "artist": "Extremoduro" },
+    { "title": "Déjame", "artist": "Los Secretos" },
+    { "title": "Pero a tu lado", "artist": "Los Secretos" },
+    { "title": "Sin documentos", "artist": "Los Rodríguez" },
+    { "title": "Cadillac solitario", "artist": "Loquillo" },
+    { "title": "Copenhague", "artist": "Vetusta Morla" },
+    { "title": "Bonito", "artist": "Jarabe de Palo" },
+    { "title": "Grita", "artist": "Jarabe de Palo" },
+    { "title": "Mi realidad", "artist": "Lori Meyers" },
+    { "title": "Lady Madrid", "artist": "Pereza" },
+    { "title": "Tenía tanto que darte", "artist": "Nena Daconte" },
+    { "title": "El secreto de las tortugas", "artist": "Maldita Nerea" },
+    { "title": "Peter Pan", "artist": "El Canto del Loco" },
+    { "title": "Yo quiero bailar", "artist": "Sonia y Selena" },
+    { "title": "Aserejé", "artist": "Las Ketchup" },
+    { "title": "La playa", "artist": "La Oreja de Van Gogh" },
+    { "title": "No hay nadie como tú", "artist": "Calle 13" },
+    { "title": "Vente pa' ca", "artist": "Ricky Martin & Maluma" },
+    { "title": "Mi gente", "artist": "J Balvin & Willy William" },
+    { "title": "Taki Taki", "artist": "DJ Snake" },
+    { "title": "China", "artist": "Anuel AA" },
+    { "title": "Qué Pretendes", "artist": "J Balvin & Ozuna" },
+    { "title": "Con Calma", "artist": "Daddy Yankee & Snow" },
+    { "title": "Escuela de calor", "artist": "Radio Futura" },
+    { "title": "Enamorado de la moda juvenil", "artist": "Radio Futura" },
+    { "title": "Mil calles llevan hacia ti", "artist": "La Guardia" },
+    { "title": "Cuando brille el sol", "artist": "La Guardia" },
+    { "title": "Al calor del amor en un bar", "artist": "Gabinete Caligari" },
+    { "title": "Veneno en la piel", "artist": "Radio Futura" },
+    { "title": "Agradecido", "artist": "Rosendo" },
+    { "title": "Maneras de vivir", "artist": "Leño" },
+    { "title": "El límite", "artist": "La Frontera" },
+    { "title": "Pongamos que hablo de Madrid", "artist": "Joaquín Sabina" },
+    { "title": "19 días y 500 noches", "artist": "Joaquín Sabina" },
+    { "title": "Y sin embargo", "artist": "Joaquín Sabina" },
+    { "title": "No me importa nada", "artist": "Luz Casal" },
+    { "title": "Piensa en mí", "artist": "Luz Casal" },
+    { "title": "Un año más", "artist": "Mecano" },
+    { "title": "Me cuesta tanto olvidarte", "artist": "Mecano" },
+    { "title": "Cruz de navajas", "artist": "Mecano" },
+    { "title": "Mujer contra mujer", "artist": "Mecano" },
+    { "title": "El 7 de septiembre", "artist": "Mecano" },
+    { "title": "Bailar pegados", "artist": "Sergio Dalma" },
+    { "title": "Amores de barra", "artist": "Ella Baila Sola" },
+    { "title": "Lo echamos a suertes", "artist": "Ella Baila Sola" },
+    { "title": "Estoy aquí", "artist": "Shakira" },
+    { "title": "Antología", "artist": "Shakira" },
+    { "title": "Rayando el sol", "artist": "Maná" },
+    { "title": "Oye mi amor", "artist": "Maná" },
+    { "title": "La camisa negra", "artist": "Juanes" },
+    { "title": "Sin miedo a nada", "artist": "Álex Ubago" },
+    { "title": "Me muero", "artist": "La Quinta Estación" },
+    { "title": "El sol no regresa", "artist": "La Quinta Estación" },
+    { "title": "Limón y sal", "artist": "Julieta Venegas" },
+    { "title": "Andar conmigo", "artist": "Julieta Venegas" },
+    { "title": "Mientes", "artist": "Camila" },
+    { "title": "Todo cambió", "artist": "Camila" },
+    { "title": "Llamado de emergencia", "artist": "Daddy Yankee" },
+    { "title": "Gasolina", "artist": "Daddy Yankee" },
+    { "title": "Lo que pasó, pasó", "artist": "Daddy Yankee" },
+    { "title": "Rakata", "artist": "Wisin & Yandel" },
+    { "title": "Abusadora", "artist": "Wisin & Yandel" },
+    { "title": "Dile", "artist": "Don Omar" },
+    { "title": "Pobre diabla", "artist": "Don Omar" },
+    { "title": "Salió el sol", "artist": "Don Omar" },
+    { "title": "Sexy movimiento", "artist": "Wisin & Yandel" },
+    { "title": "El amor", "artist": "Tito El Bambino" },
+    { "title": "Noche de entierro", "artist": "Luny Tunes" },
+    { "title": "Darte un beso", "artist": "Prince Royce" },
+    { "title": "Obsesión", "artist": "Aventura" },
+    { "title": "Ella y yo", "artist": "Aventura & Don Omar" },
+    { "title": "Bachata en Fukuoka", "artist": "Juan Luis Guerra 4.40" },
+    { "title": "Waka Waka", "artist": "Shakira" },
+    { "title": "Loba", "artist": "Shakira" },
+    { "title": "Rabiosa", "artist": "Shakira" },
+    { "title": "Taboo", "artist": "Don Omar" },
+    { "title": "Bonita", "artist": "J Balvin & Jowell & Randy" },
+    { "title": "Travesuras", "artist": "Nicky Jam" },
+    { "title": "Hasta el amanecer", "artist": "Nicky Jam" },
+    { "title": "Te boté", "artist": "Nio Garcia" },
+    { "title": "X", "artist": "Nicky Jam & J Balvin" },
+    { "title": "Criminal", "artist": "Natti Natasha & Ozuna" },
+    { "title": "Me rehúso", "artist": "Danny Ocean" },
+    { "title": "Robarte un beso", "artist": "Carlos Vives & Sebastián Yatra" },
+    { "title": "Chantaje", "artist": "Shakira & Maluma" },
+    { "title": "Súbeme la radio", "artist": "Enrique Iglesias" },
+    { "title": "Borro Cassette", "artist": "Maluma" },
+    { "title": "Cuatro babys", "artist": "Maluma" },
+    { "title": "Hawái", "artist": "Maluma" },
+    { "title": "Mayores", "artist": "Becky G & Bad Bunny" },
+    { "title": "Sin Pijama", "artist": "Becky G & Natti Natasha" },
+    { "title": "Tusa", "artist": "KAROL G & Nicki Minaj" },
+    { "title": "Bichota", "artist": "KAROL G" },
+    { "title": "Provenza", "artist": "KAROL G" },
+    { "title": "Secreto", "artist": "Anuel AA & KAROL G" },
+    { "title": "Adicto", "artist": "Tainy, Anuel AA & Ozuna" },
+    { "title": "Amorfoda", "artist": "Bad Bunny" },
+    { "title": "Callaíta", "artist": "Bad Bunny" },
+    { "title": "Safaera", "artist": "Bad Bunny" },
+    { "title": "Yo Perreo Sola", "artist": "Bad Bunny" },
+    { "title": "Dakiti", "artist": "Bad Bunny & Jhay Cortez" },
+    { "title": "La canción", "artist": "J Balvin & Bad Bunny" },
+    { "title": "Qué más pues?", "artist": "J Balvin & Maria Becerra" },
+    { "title": "La Jeepeta", "artist": "Nio Garcia" },
+    { "title": "La curiosidad", "artist": "Jay Wheeler & Myke Towers" },
+    { "title": "La nota", "artist": "Manuel Turizo" },
+    { "title": "Todo de ti", "artist": "Rauw Alejandro" },
+    { "title": "Pepas", "artist": "Farruko" },
+    { "title": "Yonaguni", "artist": "Bad Bunny" },
+    { "title": "Pareja del año", "artist": "Sebastián Yatra & Myke Towers" },
+    { "title": "Tacones rojos", "artist": "Sebastián Yatra" },
+    { "title": "Ojos marrones", "artist": "Lasso" },
+    { "title": "MAMIII", "artist": "Becky G & KAROL G" },
+    { "title": "TQG", "artist": "KAROL G & Shakira" },
+    { "title": "Shakira: Bzrp Music Sessions, Vol. 53", "artist": "Bizarrap & Shakira" },
+    { "title": "Columbia", "artist": "Quevedo" },
+    { "title": "Playa del Inglés", "artist": "Quevedo & Myke Towers" },
+    { "title": "Punto G", "artist": "Quevedo" },
+    { "title": "LALA", "artist": "Myke Towers" },
+    { "title": "La falda", "artist": "Myke Towers" },
+    { "title": "Un beso y una flor", "artist": "Nino Bravo" },
+    { "title": "Libre", "artist": "Nino Bravo" },
+    { "title": "Resistiré", "artist": "Dúo Dinámico" },
+    { "title": "Mi gran noche", "artist": "Raphael" },
+    { "title": "El rey", "artist": "José Alfredo Jiménez" },
+    { "title": "La incondicional", "artist": "Luis Miguel" },
+    { "title": "Ahora te puedes marchar", "artist": "Luis Miguel" },
+    { "title": "Suave", "artist": "Luis Miguel" },
+    { "title": "Vivir lo nuestro", "artist": "Marc Anthony & La India" },
+    { "title": "Valió la pena", "artist": "Marc Anthony" },
+    { "title": "La vida es un carnaval", "artist": "Celia Cruz" },
+    { "title": "La bilirrubina", "artist": "Juan Luis Guerra 4.40" },
+    { "title": "Livin' la Vida Loca", "artist": "Ricky Martin" },
+    { "title": "María", "artist": "Ricky Martin" },
+    { "title": "Torero", "artist": "Chayanne" },
+    { "title": "Dejaría todo", "artist": "Chayanne" },
+    { "title": "A puro dolor", "artist": "Son by Four" },
+    { "title": "Como la flor", "artist": "Selena" },
+    { "title": "Eres", "artist": "Café Tacvba" },
+    { "title": "Lamento boliviano", "artist": "Enanitos Verdes" },
+    { "title": "Matador", "artist": "Los Fabulosos Cadillacs" },
+    { "title": "Macarena", "artist": "Los del Río" },
+    { "title": "La Bamba", "artist": "Los Lobos" },
+    { "title": "Bésame mucho", "artist": "Consuelo Velázquez" },
+    { "title": "Como yo te amo", "artist": "Rocío Jurado" },
+    { "title": "Se nos rompió el amor", "artist": "Rocío Jurado" },
+    { "title": "Marinero de luces", "artist": "Isabel Pantoja" },
+    { "title": "Hoy quiero confesarme", "artist": "Isabel Pantoja" },
+    { "title": "Soy minero", "artist": "Antonio Molina" },
+    { "title": "Y viva España", "artist": "Manolo Escobar" },
+    { "title": "El baúl de los recuerdos", "artist": "Karina" },
+    { "title": "Black Is Black", "artist": "Los Bravos" },
+    { "title": "Cuéntame", "artist": "Fórmula V" },
+    { "title": "Eva María", "artist": "Fórmula V" },
+    { "title": "Un rayo de sol", "artist": "Los Diablos" },
+    { "title": "Chica ye-yé", "artist": "Concha Velasco" },
+    { "title": "Corazón contento", "artist": "Marisol" },
+    { "title": "Libertad sin ira", "artist": "Jarcha" },
+    { "title": "Cantares", "artist": "Joan Manuel Serrat" },
+    { "title": "Lucía", "artist": "Joan Manuel Serrat" },
+    { "title": "Amor de hombre", "artist": "Mocedades" },
+    { "title": "Perdóname", "artist": "Camilo Sesto" },
+    { "title": "Algo de mí", "artist": "Camilo Sesto" },
+    { "title": "Escándalo", "artist": "Raphael" },
+    { "title": "Yo soy aquel", "artist": "Raphael" },
+    { "title": "Gavilán o paloma", "artist": "José José" },
+    { "title": "El triste", "artist": "José José" },
+    { "title": "Querida", "artist": "Juan Gabriel" },
+    { "title": "Amor eterno", "artist": "Rocío Dúrcal" },
+    { "title": "La gata bajo la lluvia", "artist": "Rocío Dúrcal" },
+    { "title": "Rata de dos patas", "artist": "Paquita la del Barrio" },
+    { "title": "Burbujas de amor", "artist": "Juan Luis Guerra 4.40" },
+    { "title": "Ojalá que llueva café", "artist": "Juan Luis Guerra 4.40" },
+    { "title": "Pedro Navaja", "artist": "Rubén Blades" },
+    { "title": "De música ligera", "artist": "Soda Stereo" },
+    { "title": "Persiana americana", "artist": "Soda Stereo" },
+    { "title": "Flaca", "artist": "Andrés Calamaro" },
+    { "title": "Mil horas", "artist": "Los Abuelos de la Nada" },
+    { "title": "La guitarra", "artist": "Los Auténticos Decadentes" },
+    { "title": "Color esperanza", "artist": "Diego Torres" },
+    { "title": "Mariposa tecknicolor", "artist": "Fito Páez" },
+    { "title": "El amor después del amor", "artist": "Fito Páez" },
+    { "title": "Labios compartidos", "artist": "Maná" },
+    { "title": "Mariposa traicionera", "artist": "Maná" },
+    { "title": "Clavado en un bar", "artist": "Maná" },
+    { "title": "Ciega, sordomuda", "artist": "Shakira" },
+    { "title": "Suerte", "artist": "Shakira" },
+    { "title": "La tortura", "artist": "Shakira & Alejandro Sanz" },
+    { "title": "Amiga mía", "artist": "Alejandro Sanz" },
+    { "title": "Y, ¿si fuera ella?", "artist": "Alejandro Sanz" },
+    { "title": "Es por ti", "artist": "Juanes" },
+    { "title": "Volverte a ver", "artist": "Juanes" },
+    { "title": "Bulería", "artist": "David Bisbal" },
+    { "title": "Dígale", "artist": "David Bisbal" },
+    { "title": "Mi estrella blanca", "artist": "Fondo Flamenco" },
+    { "title": "Caminando por la vida", "artist": "Melendi" },
+    { "title": "Lágrimas desordenadas", "artist": "Melendi" },
+    { "title": "Tu jardín con enanitos", "artist": "Melendi" },
+    { "title": "Sin ti no soy nada", "artist": "Amaral" },
+    { "title": "El universo sobre mí", "artist": "Amaral" },
+    { "title": "Marta, Sebas, Guille y los demás", "artist": "Amaral" },
+    { "title": "Dramas y comedias", "artist": "Fangoria" },
+    { "title": "Ni tú ni nadie", "artist": "Alaska y Dinarama" },
+    { "title": "Carolina", "artist": "M-Clan" },
+    { "title": "Llamando a la tierra", "artist": "M-Clan" },
+    { "title": "La madre de José", "artist": "El Canto del Loco" },
+    { "title": "Insoportable", "artist": "El Canto del Loco" },
+    { "title": "Cuídate", "artist": "La Oreja de Van Gogh" },
+    { "title": "20 de enero", "artist": "La Oreja de Van Gogh" },
+    { "title": "Vino tinto", "artist": "Estopa" },
+    { "title": "Tu calorro", "artist": "Estopa" },
+    { "title": "Por la raja de tu falda", "artist": "Estopa" },
+    { "title": "Tus ojos", "artist": "Los Ronaldos" },
+    { "title": "No puedo vivir sin ti", "artist": "Los Ronaldos" },
+    { "title": "Física o química", "artist": "Despistaos" },
+    { "title": "Nada que perder", "artist": "Pignoise" },
+    { "title": "Te quiero", "artist": "Hombres G" },
+    { "title": "Venezia", "artist": "Hombres G" },
+    { "title": "Barco a Venus", "artist": "Mecano" },
+    { "title": "Maquillaje", "artist": "Mecano" },
+    { "title": "Hoy no me puedo levantar", "artist": "Mecano" },
+    { "title": "Embrujada", "artist": "Tino Casal" },
+    { "title": "Eloise", "artist": "Tino Casal" },
+    { "title": "Sarandonga", "artist": "Lolita" },
+    { "title": "Volando voy", "artist": "Camarón de la Isla" },
+    { "title": "Como el agua", "artist": "Camarón de la Isla" },
+    { "title": "Entre dos aguas", "artist": "Paco de Lucía" },
+    { "title": "Bamboleo", "artist": "Gipsy Kings" },
+    { "title": "Djobi, Djoba", "artist": "Gipsy Kings" },
+    { "title": "La barbacoa", "artist": "Georgie Dann" },
+    { "title": "Bomba", "artist": "King África" },
+    { "title": "Follow the Leader", "artist": "SBS" },
+    { "title": "Mayonesa", "artist": "Chocolate" },
+    { "title": "Paquito el Chocolatero", "artist": "King África" },
+    { "title": "Salomé", "artist": "Chayanne" },
+    { "title": "Provócame", "artist": "Chayanne" },
+    { "title": "Un siglo sin ti", "artist": "Chayanne" },
+    { "title": "Experiencia religiosa", "artist": "Enrique Iglesias" },
+    { "title": "Héroe", "artist": "Enrique Iglesias" },
+    { "title": "Propuesta indecente", "artist": "Romeo Santos" },
+    { "title": "Eres mía", "artist": "Romeo Santos" },
+    { "title": "Tití me preguntó", "artist": "Bad Bunny" },
+    { "title": "Me porto bonito", "artist": "Bad Bunny & Chencho Corleone" },
+    { "title": "Ojitos lindos", "artist": "Bad Bunny & Bomba Estéreo" },
+    { "title": "Moscow Mule", "artist": "Bad Bunny" },
+    { "title": "Efecto", "artist": "Bad Bunny" },
+    { "title": "Si antes te hubiera conocido", "artist": "KAROL G" },
+    { "title": "Gata Only", "artist": "FloyyMenor & Cris MJ" },
+    { "title": "Ella baila sola", "artist": "Eslabon Armado & Peso Pluma" },
+    { "title": "La bebe", "artist": "Yng Lvcas & Peso Pluma" },
+    { "title": "Luna", "artist": "Feid & ATL Jacob" },
+    { "title": "Feliz cumpleaños Ferxxo", "artist": "Feid" },
+    { "title": "La bachata", "artist": "Manuel Turizo" },
+    { "title": "Despechá", "artist": "ROSALÍA" },
+    { "title": "Monotonía", "artist": "Shakira & Ozuna" },
+    { "title": "Acróstico", "artist": "Shakira" }
   ],
   "historicEnglish": [
-    {
-      "title": "Billie Jean",
-      "artist": "Michael Jackson"
-    },
-    {
-      "title": "Beat It",
-      "artist": "Michael Jackson"
-    },
-    {
-      "title": "Like a Prayer",
-      "artist": "Madonna"
-    },
-    {
-      "title": "Take On Me",
-      "artist": "a-ha"
-    },
-    {
-      "title": "Sweet Child O' Mine",
-      "artist": "Guns N' Roses"
-    },
-    {
-      "title": "Every Breath You Take",
-      "artist": "The Police"
-    },
-    {
-      "title": "I Wanna Dance with Somebody",
-      "artist": "Whitney Houston"
-    },
-    {
-      "title": "Girls Just Want to Have Fun",
-      "artist": "Cyndi Lauper"
-    },
-    {
-      "title": "Livin' on a Prayer",
-      "artist": "Bon Jovi"
-    },
-    {
-      "title": "With or Without You",
-      "artist": "U2"
-    },
-    {
-      "title": "Africa",
-      "artist": "TOTO"
-    },
-    {
-      "title": "Nothing Compares 2 U",
-      "artist": "Sinéad O'Connor"
-    },
-    {
-      "title": "Smells Like Teen Spirit",
-      "artist": "Nirvana"
-    },
-    {
-      "title": "Wonderwall",
-      "artist": "Oasis"
-    },
-    {
-      "title": "I Want It That Way",
-      "artist": "Backstreet Boys"
-    },
-    {
-      "title": "Wannabe",
-      "artist": "Spice Girls"
-    },
-    {
-      "title": "Baby One More Time",
-      "artist": "Britney Spears"
-    },
-    {
-      "title": "No Scrubs",
-      "artist": "TLC"
-    },
-    {
-      "title": "Iris",
-      "artist": "Goo Goo Dolls"
-    },
-    {
-      "title": "Creep",
-      "artist": "Radiohead"
-    },
-    {
-      "title": "Losing My Religion",
-      "artist": "R.E.M."
-    },
-    {
-      "title": "Killing Me Softly with His Song",
-      "artist": "Fugees"
-    },
-    {
-      "title": "My Heart Will Go On",
-      "artist": "Celine Dion"
-    },
-    {
-      "title": "Don't Speak",
-      "artist": "No Doubt"
-    },
-    {
-      "title": "Mr. Brightside",
-      "artist": "The Killers"
-    },
-    {
-      "title": "Crazy in Love",
-      "artist": "Beyoncé"
-    },
-    {
-      "title": "Yeah!",
-      "artist": "Usher"
-    },
-    {
-      "title": "Hey Ya!",
-      "artist": "Outkast"
-    },
-    {
-      "title": "Since U Been Gone",
-      "artist": "Kelly Clarkson"
-    },
-    {
-      "title": "Umbrella",
-      "artist": "Rihanna"
-    },
-    {
-      "title": "Rehab",
-      "artist": "Amy Winehouse"
-    },
-    {
-      "title": "Hips Don't Lie",
-      "artist": "Shakira"
-    },
-    {
-      "title": "Poker Face",
-      "artist": "Lady Gaga"
-    },
-    {
-      "title": "Single Ladies",
-      "artist": "Beyoncé"
-    },
-    {
-      "title": "Viva la Vida",
-      "artist": "Coldplay"
-    },
-    {
-      "title": "Bleeding Love",
-      "artist": "Leona Lewis"
-    },
-    {
-      "title": "In Da Club",
-      "artist": "50 Cent"
-    },
-    {
-      "title": "Rolling in the Deep",
-      "artist": "Adele"
-    },
-    {
-      "title": "Someone Like You",
-      "artist": "Adele"
-    },
-    {
-      "title": "Call Me Maybe",
-      "artist": "Carly Rae Jepsen"
-    },
-    {
-      "title": "We Found Love",
-      "artist": "Rihanna"
-    },
-    {
-      "title": "Somebody That I Used to Know",
-      "artist": "Gotye"
-    },
-    {
-      "title": "Blurred Lines",
-      "artist": "Robin Thicke"
-    },
-    {
-      "title": "Get Lucky",
-      "artist": "Daft Punk"
-    },
-    {
-      "title": "Uptown Funk",
-      "artist": "Mark Ronson"
-    },
-    {
-      "title": "Shape of You",
-      "artist": "Ed Sheeran"
-    },
-    {
-      "title": "Despacito",
-      "artist": "Luis Fonsi"
-    },
-    {
-      "title": "Havana",
-      "artist": "Camila Cabello"
-    },
-    {
-      "title": "Shallow",
-      "artist": "Lady Gaga & Bradley Cooper"
-    },
-    {
-      "title": "Old Town Road",
-      "artist": "Lil Nas X"
-    },
-    {
-      "title": "bad guy",
-      "artist": "Billie Eilish"
-    },
-    {
-      "title": "Dancing Queen",
-      "artist": "ABBA"
-    },
-    {
-      "title": "Bohemian Rhapsody",
-      "artist": "Queen"
-    },
-    {
-      "title": "Another One Bites the Dust",
-      "artist": "Queen"
-    },
-    {
-      "title": "Hotel California",
-      "artist": "Eagles"
-    },
-    {
-      "title": "September",
-      "artist": "Earth, Wind & Fire"
-    },
-    {
-      "title": "Stayin' Alive",
-      "artist": "Bee Gees"
-    },
-    {
-      "title": "Don't Stop Believin'",
-      "artist": "Journey"
-    },
-    {
-      "title": "Eye of the Tiger",
-      "artist": "Survivor"
-    },
-    {
-      "title": "The Final Countdown",
-      "artist": "Europe"
-    },
-    {
-      "title": "Careless Whisper",
-      "artist": "George Michael"
-    },
-    {
-      "title": "Faith",
-      "artist": "George Michael"
-    },
-    {
-      "title": "Man in the Mirror",
-      "artist": "Michael Jackson"
-    },
-    {
-      "title": "Smooth Criminal",
-      "artist": "Michael Jackson"
-    },
-    {
-      "title": "Like a Virgin",
-      "artist": "Madonna"
-    },
-    {
-      "title": "Vogue",
-      "artist": "Madonna"
-    },
-    {
-      "title": "Enter Sandman",
-      "artist": "Metallica"
-    },
-    {
-      "title": "Under the Bridge",
-      "artist": "Red Hot Chili Peppers"
-    },
-    {
-      "title": "Zombie",
-      "artist": "The Cranberries"
-    },
-    {
-      "title": "What's Up?",
-      "artist": "4 Non Blondes"
-    },
-    {
-      "title": "The Real Slim Shady",
-      "artist": "Eminem"
-    },
-    {
-      "title": "Stan",
-      "artist": "Eminem"
-    },
-    {
-      "title": "In the End",
-      "artist": "Linkin Park"
-    },
-    {
-      "title": "Numb",
-      "artist": "Linkin Park"
-    },
-    {
-      "title": "Bring Me to Life",
-      "artist": "Evanescence"
-    },
-    {
-      "title": "Toxic",
-      "artist": "Britney Spears"
-    },
-    {
-      "title": "Complicated",
-      "artist": "Avril Lavigne"
-    },
-    {
-      "title": "The Scientist",
-      "artist": "Coldplay"
-    },
-    {
-      "title": "Firework",
-      "artist": "Katy Perry"
-    },
-    {
-      "title": "Party Rock Anthem",
-      "artist": "LMFAO"
-    },
-    {
-      "title": "Titanium",
-      "artist": "David Guetta & Sia"
-    },
-    {
-      "title": "Starships",
-      "artist": "Nicki Minaj"
-    },
-    {
-      "title": "Locked Out of Heaven",
-      "artist": "Bruno Mars"
-    },
-    {
-      "title": "Counting Stars",
-      "artist": "OneRepublic"
-    },
-    {
-      "title": "Radioactive",
-      "artist": "Imagine Dragons"
-    },
-    {
-      "title": "Royals",
-      "artist": "Lorde"
-    },
-    {
-      "title": "Can't Feel My Face",
-      "artist": "The Weeknd"
-    },
-    {
-      "title": "Closer",
-      "artist": "The Chainsmokers & Halsey"
-    },
-    {
-      "title": "One Dance",
-      "artist": "Drake"
-    },
-    {
-      "title": "God's Plan",
-      "artist": "Drake"
-    },
-    {
-      "title": "Purple Rain",
-      "artist": "Prince"
-    },
-    {
-      "title": "Kiss",
-      "artist": "Prince"
-    },
-    {
-      "title": "The Power of Love",
-      "artist": "Huey Lewis & The News"
-    },
-    {
-      "title": "Heaven Is a Place on Earth",
-      "artist": "Belinda Carlisle"
-    },
-    {
-      "title": "Eternal Flame",
-      "artist": "The Bangles"
-    },
-    {
-      "title": "Walking on Sunshine",
-      "artist": "Katrina and the Waves"
-    },
-    {
-      "title": "You Spin Me Round",
-      "artist": "Dead or Alive"
-    },
-    {
-      "title": "Tainted Love",
-      "artist": "Soft Cell"
-    },
-    {
-      "title": "Take My Breath Away",
-      "artist": "Berlin"
-    },
-    {
-      "title": "Everybody Wants to Rule the World",
-      "artist": "Tears for Fears"
-    },
-    {
-      "title": "Shout",
-      "artist": "Tears for Fears"
-    },
-    {
-      "title": "Fast Car",
-      "artist": "Tracy Chapman"
-    },
-    {
-      "title": "Simply the Best",
-      "artist": "Tina Turner"
-    },
-    {
-      "title": "The Best",
-      "artist": "Tina Turner"
-    },
-    {
-      "title": "I Still Haven't Found What I'm Looking For",
-      "artist": "U2"
-    },
-    {
-      "title": "Where the Streets Have No Name",
-      "artist": "U2"
-    },
-    {
-      "title": "Enjoy the Silence",
-      "artist": "Depeche Mode"
-    },
-    {
-      "title": "Personal Jesus",
-      "artist": "Depeche Mode"
-    },
-    {
-      "title": "Nothing Else Matters",
-      "artist": "Metallica"
-    },
-    {
-      "title": "Black Hole Sun",
-      "artist": "Soundgarden"
-    },
-    {
-      "title": "Basket Case",
-      "artist": "Green Day"
-    },
-    {
-      "title": "Good Riddance",
-      "artist": "Green Day"
-    },
-    {
-      "title": "Song 2",
-      "artist": "Blur"
-    },
-    {
-      "title": "Bittersweet Symphony",
-      "artist": "The Verve"
-    },
-    {
-      "title": "Torn",
-      "artist": "Natalie Imbruglia"
-    },
-    {
-      "title": "You Oughta Know",
-      "artist": "Alanis Morissette"
-    },
-    {
-      "title": "I Don't Want to Miss a Thing",
-      "artist": "Aerosmith"
-    },
-    {
-      "title": "No Diggity",
-      "artist": "Blackstreet"
-    },
-    {
-      "title": "Return of the Mack",
-      "artist": "Mark Morrison"
-    },
-    {
-      "title": "In the Club",
-      "artist": "50 Cent"
-    },
-    {
-      "title": "Without Me",
-      "artist": "Eminem"
-    },
-    {
-      "title": "Lose Yourself",
-      "artist": "Eminem"
-    },
-    {
-      "title": "The Way You Move",
-      "artist": "Outkast"
-    },
-    {
-      "title": "Gold Digger",
-      "artist": "Kanye West"
-    },
-    {
-      "title": "Stronger",
-      "artist": "Kanye West"
-    },
-    {
-      "title": "SexyBack",
-      "artist": "Justin Timberlake"
-    },
-    {
-      "title": "Cry Me a River",
-      "artist": "Justin Timberlake"
-    },
-    {
-      "title": "Crazy",
-      "artist": "Gnarls Barkley"
-    },
-    {
-      "title": "Apologize",
-      "artist": "Timbaland feat. OneRepublic"
-    },
-    {
-      "title": "Low",
-      "artist": "Flo Rida"
-    },
-    {
-      "title": "I Gotta Feeling",
-      "artist": "The Black Eyed Peas"
-    },
-    {
-      "title": "Boom Boom Pow",
-      "artist": "The Black Eyed Peas"
-    },
-    {
-      "title": "Just Dance",
-      "artist": "Lady Gaga"
-    },
-    {
-      "title": "Paparazzi",
-      "artist": "Lady Gaga"
-    },
-    {
-      "title": "Love Story",
-      "artist": "Taylor Swift"
-    },
-    {
-      "title": "You Belong with Me",
-      "artist": "Taylor Swift"
-    },
-    {
-      "title": "Disturbia",
-      "artist": "Rihanna"
-    },
-    {
-      "title": "Only Girl (In the World)",
-      "artist": "Rihanna"
-    },
-    {
-      "title": "Empire State of Mind",
-      "artist": "Jay-Z feat. Alicia Keys"
-    },
-    {
-      "title": "Airplanes",
-      "artist": "B.o.B feat. Hayley Williams"
-    },
-    {
-      "title": "Just the Way You Are",
-      "artist": "Bruno Mars"
-    },
-    {
-      "title": "Grenade",
-      "artist": "Bruno Mars"
-    },
-    {
-      "title": "The Lazy Song",
-      "artist": "Bruno Mars"
-    },
-    {
-      "title": "Give Me Everything",
-      "artist": "Pitbull feat. Ne-Yo, Afrojack & Nayer"
-    },
-    {
-      "title": "Moves Like Jagger",
-      "artist": "Maroon 5 feat. Christina Aguilera"
-    },
-    {
-      "title": "We Are Young",
-      "artist": "fun. feat. Janelle Monáe"
-    },
-    {
-      "title": "Payphone",
-      "artist": "Maroon 5 feat. Wiz Khalifa"
-    },
-    {
-      "title": "Some Nights",
-      "artist": "fun."
-    },
-    {
-      "title": "Thrift Shop",
-      "artist": "Macklemore & Ryan Lewis"
-    },
-    {
-      "title": "Wake Me Up",
-      "artist": "Avicii"
-    },
-    {
-      "title": "Levels",
-      "artist": "Avicii"
-    },
-    {
-      "title": "Stay",
-      "artist": "Rihanna feat. Mikky Ekko"
-    },
-    {
-      "title": "Can't Hold Us",
-      "artist": "Macklemore & Ryan Lewis"
-    },
-    {
-      "title": "Happy",
-      "artist": "Pharrell Williams"
-    },
-    {
-      "title": "All of Me",
-      "artist": "John Legend"
-    },
-    {
-      "title": "Chandelier",
-      "artist": "Sia"
-    },
-    {
-      "title": "Dark Horse",
-      "artist": "Katy Perry feat. Juicy J"
-    },
-    {
-      "title": "Stay with Me",
-      "artist": "Sam Smith"
-    },
-    {
-      "title": "Roar",
-      "artist": "Katy Perry"
-    },
-    {
-      "title": "Problem",
-      "artist": "Ariana Grande feat. Iggy Azalea"
-    },
-    {
-      "title": "Bang Bang",
-      "artist": "Jessie J, Ariana Grande & Nicki Minaj"
-    },
-    {
-      "title": "Fancy",
-      "artist": "Iggy Azalea feat. Charli XCX"
-    },
-    {
-      "title": "Rude",
-      "artist": "MAGIC!"
-    },
-    {
-      "title": "Cheerleader",
-      "artist": "OMI"
-    },
-    {
-      "title": "Lean On",
-      "artist": "Major Lazer & DJ Snake feat. MØ"
-    },
-    {
-      "title": "Sorry",
-      "artist": "Justin Bieber"
-    },
-    {
-      "title": "Love Yourself",
-      "artist": "Justin Bieber"
-    },
-    {
-      "title": "Hello",
-      "artist": "Adele"
-    },
-    {
-      "title": "7 Years",
-      "artist": "Lukas Graham"
-    },
-    {
-      "title": "Stressed Out",
-      "artist": "Twenty One Pilots"
-    },
-    {
-      "title": "Cheap Thrills",
-      "artist": "Sia"
-    },
-    {
-      "title": "This Is What You Came For",
-      "artist": "Calvin Harris feat. Rihanna"
-    },
-    {
-      "title": "Starboy",
-      "artist": "The Weeknd feat. Daft Punk"
-    },
-    {
-      "title": "Attention",
-      "artist": "Charlie Puth"
-    },
-    {
-      "title": "Congratulations",
-      "artist": "Post Malone feat. Quavo"
-    },
-    {
-      "title": "Rockstar",
-      "artist": "Post Malone feat. 21 Savage"
-    },
-    {
-      "title": "HUMBLE.",
-      "artist": "Kendrick Lamar"
-    },
-    {
-      "title": "Bad and Boujee",
-      "artist": "Migos feat. Lil Uzi Vert"
-    },
-    {
-      "title": "Mask Off",
-      "artist": "Future"
-    },
-    {
-      "title": "Perfect",
-      "artist": "Ed Sheeran"
-    },
-    {
-      "title": "Finesse",
-      "artist": "Bruno Mars feat. Cardi B"
-    },
-    {
-      "title": "Thank U, Next",
-      "artist": "Ariana Grande"
-    },
-    {
-      "title": "Sicko Mode",
-      "artist": "Travis Scott"
-    },
-    {
-      "title": "Sunflower",
-      "artist": "Post Malone & Swae Lee"
-    },
-    {
-      "title": "Lucid Dreams",
-      "artist": "Juice WRLD"
-    },
-    {
-      "title": "Without Me",
-      "artist": "Halsey"
-    },
-    {
-      "title": "Señorita",
-      "artist": "Shawn Mendes & Camila Cabello"
-    },
-    {
-      "title": "Dance Monkey",
-      "artist": "Tones and I"
-    },
-    {
-      "title": "Circles",
-      "artist": "Post Malone"
-    },
-    {
-      "title": "Blinding Lights",
-      "artist": "The Weeknd"
-    },
-    {
-      "title": "The Box",
-      "artist": "Roddy Ricch"
-    },
-    {
-      "title": "Watermelon Sugar",
-      "artist": "Harry Styles"
-    },
-    {
-      "title": "Levitating",
-      "artist": "Dua Lipa"
-    },
-    {
-      "title": "Don't Start Now",
-      "artist": "Dua Lipa"
-    },
-    {
-      "title": "Respect",
-      "artist": "Aretha Franklin"
-    },
-    {
-      "title": "Superstition",
-      "artist": "Stevie Wonder"
-    },
-    {
-      "title": "Let's Stay Together",
-      "artist": "Al Green"
-    },
-    {
-      "title": "Dream On",
-      "artist": "Aerosmith"
-    },
-    {
-      "title": "Born to Run",
-      "artist": "Bruce Springsteen"
-    },
-    {
-      "title": "We Will Rock You",
-      "artist": "Queen"
-    },
-    {
-      "title": "We Are the Champions",
-      "artist": "Queen"
-    },
-    {
-      "title": "Go Your Own Way",
-      "artist": "Fleetwood Mac"
-    },
-    {
-      "title": "Dreams",
-      "artist": "Fleetwood Mac"
-    },
-    {
-      "title": "Roxanne",
-      "artist": "The Police"
-    },
-    {
-      "title": "Message in a Bottle",
-      "artist": "The Police"
-    },
-    {
-      "title": "Back in Black",
-      "artist": "AC/DC"
-    },
-    {
-      "title": "Highway to Hell",
-      "artist": "AC/DC"
-    },
-    {
-      "title": "Free Fallin'",
-      "artist": "Tom Petty"
-    },
-    {
-      "title": "Summer of '69",
-      "artist": "Bryan Adams"
-    },
-    {
-      "title": "Everybody (Backstreet's Back)",
-      "artist": "Backstreet Boys"
-    },
-    {
-      "title": "Genie in a Bottle",
-      "artist": "Christina Aguilera"
-    },
-    {
-      "title": "Say My Name",
-      "artist": "Destiny's Child"
-    },
-    {
-      "title": "Family Affair",
-      "artist": "Mary J. Blige"
-    },
-    {
-      "title": "Ms. Jackson",
-      "artist": "Outkast"
-    },
-    {
-      "title": "Harder to Breathe",
-      "artist": "Maroon 5"
-    },
-    {
-      "title": "Feel Good Inc.",
-      "artist": "Gorillaz"
-    },
-    {
-      "title": "American Idiot",
-      "artist": "Green Day"
-    }
+    { "title": "Billie Jean", "artist": "Michael Jackson" },
+    { "title": "Beat It", "artist": "Michael Jackson" },
+    { "title": "Like a Prayer", "artist": "Madonna" },
+    { "title": "Take On Me", "artist": "a-ha" },
+    { "title": "Sweet Child O' Mine", "artist": "Guns N' Roses" },
+    { "title": "Every Breath You Take", "artist": "The Police" },
+    { "title": "I Wanna Dance with Somebody", "artist": "Whitney Houston" },
+    { "title": "Girls Just Want to Have Fun", "artist": "Cyndi Lauper" },
+    { "title": "Livin' on a Prayer", "artist": "Bon Jovi" },
+    { "title": "With or Without You", "artist": "U2" },
+    { "title": "Africa", "artist": "TOTO" },
+    { "title": "Nothing Compares 2 U", "artist": "Sinéad O'Connor" },
+    { "title": "Smells Like Teen Spirit", "artist": "Nirvana" },
+    { "title": "Wonderwall", "artist": "Oasis" },
+    { "title": "I Want It That Way", "artist": "Backstreet Boys" },
+    { "title": "Wannabe", "artist": "Spice Girls" },
+    { "title": "...Baby One More Time", "artist": "Britney Spears" },
+    { "title": "No Scrubs", "artist": "TLC" },
+    { "title": "Iris", "artist": "Goo Goo Dolls" },
+    { "title": "Creep", "artist": "Radiohead" },
+    { "title": "Losing My Religion", "artist": "R.E.M." },
+    { "title": "Killing Me Softly with His Song", "artist": "Fugees" },
+    { "title": "My Heart Will Go On", "artist": "Celine Dion" },
+    { "title": "Don't Speak", "artist": "No Doubt" },
+    { "title": "Mr. Brightside", "artist": "The Killers" },
+    { "title": "Crazy in Love", "artist": "Beyoncé" },
+    { "title": "Yeah!", "artist": "Usher" },
+    { "title": "Hey Ya!", "artist": "Outkast" },
+    { "title": "Since U Been Gone", "artist": "Kelly Clarkson" },
+    { "title": "Umbrella", "artist": "Rihanna" },
+    { "title": "Rehab", "artist": "Amy Winehouse" },
+    { "title": "Hips Don't Lie", "artist": "Shakira" },
+    { "title": "Poker Face", "artist": "Lady Gaga" },
+    { "title": "Single Ladies", "artist": "Beyoncé" },
+    { "title": "Viva la Vida", "artist": "Coldplay" },
+    { "title": "Bleeding Love", "artist": "Leona Lewis" },
+    { "title": "In Da Club", "artist": "50 Cent" },
+    { "title": "Rolling in the Deep", "artist": "Adele" },
+    { "title": "Someone Like You", "artist": "Adele" },
+    { "title": "Call Me Maybe", "artist": "Carly Rae Jepsen" },
+    { "title": "We Found Love", "artist": "Rihanna" },
+    { "title": "Somebody That I Used to Know", "artist": "Gotye" },
+    { "title": "Blurred Lines", "artist": "Robin Thicke" },
+    { "title": "Get Lucky", "artist": "Daft Punk" },
+    { "title": "Uptown Funk", "artist": "Mark Ronson" },
+    { "title": "Shape of You", "artist": "Ed Sheeran" },
+    { "title": "Havana", "artist": "Camila Cabello" },
+    { "title": "Shallow", "artist": "Lady Gaga & Bradley Cooper" },
+    { "title": "Old Town Road", "artist": "Lil Nas X" },
+    { "title": "bad guy", "artist": "Billie Eilish" },
+    { "title": "Dancing Queen", "artist": "ABBA" },
+    { "title": "Bohemian Rhapsody", "artist": "Queen" },
+    { "title": "Another One Bites the Dust", "artist": "Queen" },
+    { "title": "Hotel California", "artist": "Eagles" },
+    { "title": "September", "artist": "Earth, Wind & Fire" },
+    { "title": "Stayin' Alive", "artist": "Bee Gees" },
+    { "title": "Don't Stop Believin'", "artist": "Journey" },
+    { "title": "Eye of the Tiger", "artist": "Survivor" },
+    { "title": "The Final Countdown", "artist": "Europe" },
+    { "title": "Careless Whisper", "artist": "George Michael" },
+    { "title": "Faith", "artist": "George Michael" },
+    { "title": "Man in the Mirror", "artist": "Michael Jackson" },
+    { "title": "Smooth Criminal", "artist": "Michael Jackson" },
+    { "title": "Like a Virgin", "artist": "Madonna" },
+    { "title": "Vogue", "artist": "Madonna" },
+    { "title": "Enter Sandman", "artist": "Metallica" },
+    { "title": "Under the Bridge", "artist": "Red Hot Chili Peppers" },
+    { "title": "Zombie", "artist": "The Cranberries" },
+    { "title": "What's Up?", "artist": "4 Non Blondes" },
+    { "title": "The Real Slim Shady", "artist": "Eminem" },
+    { "title": "Stan", "artist": "Eminem" },
+    { "title": "In the End", "artist": "Linkin Park" },
+    { "title": "Numb", "artist": "Linkin Park" },
+    { "title": "Bring Me to Life", "artist": "Evanescence" },
+    { "title": "Toxic", "artist": "Britney Spears" },
+    { "title": "Complicated", "artist": "Avril Lavigne" },
+    { "title": "The Scientist", "artist": "Coldplay" },
+    { "title": "Firework", "artist": "Katy Perry" },
+    { "title": "Party Rock Anthem", "artist": "LMFAO" },
+    { "title": "Titanium", "artist": "David Guetta & Sia" },
+    { "title": "Starships", "artist": "Nicki Minaj" },
+    { "title": "Locked Out of Heaven", "artist": "Bruno Mars" },
+    { "title": "Counting Stars", "artist": "OneRepublic" },
+    { "title": "Radioactive", "artist": "Imagine Dragons" },
+    { "title": "Royals", "artist": "Lorde" },
+    { "title": "Can't Feel My Face", "artist": "The Weeknd" },
+    { "title": "Closer", "artist": "The Chainsmokers & Halsey" },
+    { "title": "One Dance", "artist": "Drake" },
+    { "title": "God's Plan", "artist": "Drake" },
+    { "title": "Purple Rain", "artist": "Prince" },
+    { "title": "Kiss", "artist": "Prince" },
+    { "title": "The Power of Love", "artist": "Huey Lewis & The News" },
+    { "title": "Heaven Is a Place on Earth", "artist": "Belinda Carlisle" },
+    { "title": "Eternal Flame", "artist": "The Bangles" },
+    { "title": "Walking on Sunshine", "artist": "Katrina and the Waves" },
+    { "title": "You Spin Me Round", "artist": "Dead or Alive" },
+    { "title": "Tainted Love", "artist": "Soft Cell" },
+    { "title": "Take My Breath Away", "artist": "Berlin" },
+    { "title": "Everybody Wants to Rule the World", "artist": "Tears for Fears" },
+    { "title": "Shout", "artist": "Tears for Fears" },
+    { "title": "Fast Car", "artist": "Tracy Chapman" },
+    { "title": "The Best", "artist": "Tina Turner" },
+    { "title": "I Still Haven't Found What I'm Looking For", "artist": "U2" },
+    { "title": "Where the Streets Have No Name", "artist": "U2" },
+    { "title": "Enjoy the Silence", "artist": "Depeche Mode" },
+    { "title": "Personal Jesus", "artist": "Depeche Mode" },
+    { "title": "Nothing Else Matters", "artist": "Metallica" },
+    { "title": "Black Hole Sun", "artist": "Soundgarden" },
+    { "title": "Basket Case", "artist": "Green Day" },
+    { "title": "Good Riddance", "artist": "Green Day" },
+    { "title": "Song 2", "artist": "Blur" },
+    { "title": "Bitter Sweet Symphony", "artist": "The Verve" },
+    { "title": "Torn", "artist": "Natalie Imbruglia" },
+    { "title": "You Oughta Know", "artist": "Alanis Morissette" },
+    { "title": "I Don't Want to Miss a Thing", "artist": "Aerosmith" },
+    { "title": "No Diggity", "artist": "Blackstreet" },
+    { "title": "Return of the Mack", "artist": "Mark Morrison" },
+    { "title": "Without Me", "artist": "Eminem" },
+    { "title": "Lose Yourself", "artist": "Eminem" },
+    { "title": "Gold Digger", "artist": "Kanye West" },
+    { "title": "Stronger", "artist": "Kanye West" },
+    { "title": "SexyBack", "artist": "Justin Timberlake" },
+    { "title": "Cry Me a River", "artist": "Justin Timberlake" },
+    { "title": "Crazy", "artist": "Gnarls Barkley" },
+    { "title": "Apologize", "artist": "Timbaland & OneRepublic" },
+    { "title": "Low", "artist": "Flo Rida" },
+    { "title": "I Gotta Feeling", "artist": "The Black Eyed Peas" },
+    { "title": "Boom Boom Pow", "artist": "The Black Eyed Peas" },
+    { "title": "Just Dance", "artist": "Lady Gaga" },
+    { "title": "Paparazzi", "artist": "Lady Gaga" },
+    { "title": "Love Story", "artist": "Taylor Swift" },
+    { "title": "You Belong with Me", "artist": "Taylor Swift" },
+    { "title": "Disturbia", "artist": "Rihanna" },
+    { "title": "Only Girl (In the World)", "artist": "Rihanna" },
+    { "title": "Empire State of Mind", "artist": "JAY-Z & Alicia Keys" },
+    { "title": "Just the Way You Are", "artist": "Bruno Mars" },
+    { "title": "Grenade", "artist": "Bruno Mars" },
+    { "title": "The Lazy Song", "artist": "Bruno Mars" },
+    { "title": "Give Me Everything", "artist": "Pitbull" },
+    { "title": "Moves Like Jagger", "artist": "Maroon 5" },
+    { "title": "We Are Young", "artist": "fun." },
+    { "title": "Payphone", "artist": "Maroon 5" },
+    { "title": "Thrift Shop", "artist": "Macklemore & Ryan Lewis" },
+    { "title": "Wake Me Up", "artist": "Avicii" },
+    { "title": "Levels", "artist": "Avicii" },
+    { "title": "Stay", "artist": "Rihanna" },
+    { "title": "Can't Hold Us", "artist": "Macklemore & Ryan Lewis" },
+    { "title": "Happy", "artist": "Pharrell Williams" },
+    { "title": "All of Me", "artist": "John Legend" },
+    { "title": "Chandelier", "artist": "Sia" },
+    { "title": "Dark Horse", "artist": "Katy Perry" },
+    { "title": "Stay with Me", "artist": "Sam Smith" },
+    { "title": "Roar", "artist": "Katy Perry" },
+    { "title": "Problem", "artist": "Ariana Grande" },
+    { "title": "Bang Bang", "artist": "Jessie J, Ariana Grande & Nicki Minaj" },
+    { "title": "Fancy", "artist": "Iggy Azalea" },
+    { "title": "Rude", "artist": "MAGIC!" },
+    { "title": "Cheerleader", "artist": "OMI" },
+    { "title": "Lean On", "artist": "Major Lazer & DJ Snake" },
+    { "title": "Sorry", "artist": "Justin Bieber" },
+    { "title": "Love Yourself", "artist": "Justin Bieber" },
+    { "title": "Hello", "artist": "Adele" },
+    { "title": "7 Years", "artist": "Lukas Graham" },
+    { "title": "Stressed Out", "artist": "Twenty One Pilots" },
+    { "title": "Cheap Thrills", "artist": "Sia" },
+    { "title": "This Is What You Came For", "artist": "Calvin Harris & Rihanna" },
+    { "title": "Starboy", "artist": "The Weeknd & Daft Punk" },
+    { "title": "Attention", "artist": "Charlie Puth" },
+    { "title": "Rockstar", "artist": "Post Malone" },
+    { "title": "HUMBLE.", "artist": "Kendrick Lamar" },
+    { "title": "Perfect", "artist": "Ed Sheeran" },
+    { "title": "Thank U, Next", "artist": "Ariana Grande" },
+    { "title": "Sicko Mode", "artist": "Travis Scott" },
+    { "title": "Sunflower", "artist": "Post Malone & Swae Lee" },
+    { "title": "Lucid Dreams", "artist": "Juice WRLD" },
+    { "title": "Señorita", "artist": "Shawn Mendes & Camila Cabello" },
+    { "title": "Dance Monkey", "artist": "Tones and I" },
+    { "title": "Circles", "artist": "Post Malone" },
+    { "title": "Blinding Lights", "artist": "The Weeknd" },
+    { "title": "The Box", "artist": "Roddy Ricch" },
+    { "title": "Watermelon Sugar", "artist": "Harry Styles" },
+    { "title": "Levitating", "artist": "Dua Lipa" },
+    { "title": "Don't Start Now", "artist": "Dua Lipa" },
+    { "title": "Respect", "artist": "Aretha Franklin" },
+    { "title": "Superstition", "artist": "Stevie Wonder" },
+    { "title": "Let's Stay Together", "artist": "Al Green" },
+    { "title": "Dream On", "artist": "Aerosmith" },
+    { "title": "Born to Run", "artist": "Bruce Springsteen" },
+    { "title": "We Will Rock You", "artist": "Queen" },
+    { "title": "We Are the Champions", "artist": "Queen" },
+    { "title": "Go Your Own Way", "artist": "Fleetwood Mac" },
+    { "title": "Dreams", "artist": "Fleetwood Mac" },
+    { "title": "Roxanne", "artist": "The Police" },
+    { "title": "Message in a Bottle", "artist": "The Police" },
+    { "title": "Back in Black", "artist": "AC/DC" },
+    { "title": "Highway to Hell", "artist": "AC/DC" },
+    { "title": "Free Fallin'", "artist": "Tom Petty" },
+    { "title": "Summer of '69", "artist": "Bryan Adams" },
+    { "title": "Everybody (Backstreet's Back)", "artist": "Backstreet Boys" },
+    { "title": "Genie in a Bottle", "artist": "Christina Aguilera" },
+    { "title": "Say My Name", "artist": "Destiny's Child" },
+    { "title": "Ms. Jackson", "artist": "Outkast" },
+    { "title": "Feel Good Inc.", "artist": "Gorillaz" },
+    { "title": "American Idiot", "artist": "Green Day" },
+    { "title": "Thriller", "artist": "Michael Jackson" },
+    { "title": "Hey Jude", "artist": "The Beatles" },
+    { "title": "Let It Be", "artist": "The Beatles" },
+    { "title": "Yesterday", "artist": "The Beatles" },
+    { "title": "Here Comes the Sun", "artist": "The Beatles" },
+    { "title": "Come Together", "artist": "The Beatles" },
+    { "title": "Imagine", "artist": "John Lennon" },
+    { "title": "(I Can't Get No) Satisfaction", "artist": "The Rolling Stones" },
+    { "title": "Paint It, Black", "artist": "The Rolling Stones" },
+    { "title": "Start Me Up", "artist": "The Rolling Stones" },
+    { "title": "Stairway to Heaven", "artist": "Led Zeppelin" },
+    { "title": "Whole Lotta Love", "artist": "Led Zeppelin" },
+    { "title": "Wish You Were Here", "artist": "Pink Floyd" },
+    { "title": "Another Brick in the Wall, Pt. 2", "artist": "Pink Floyd" },
+    { "title": "Light My Fire", "artist": "The Doors" },
+    { "title": "Fortunate Son", "artist": "Creedence Clearwater Revival" },
+    { "title": "Have You Ever Seen the Rain", "artist": "Creedence Clearwater Revival" },
+    { "title": "Sweet Home Alabama", "artist": "Lynyrd Skynyrd" },
+    { "title": "Free Bird", "artist": "Lynyrd Skynyrd" },
+    { "title": "Your Song", "artist": "Elton John" },
+    { "title": "Rocket Man", "artist": "Elton John" },
+    { "title": "I'm Still Standing", "artist": "Elton John" },
+    { "title": "Heroes", "artist": "David Bowie" },
+    { "title": "Starman", "artist": "David Bowie" },
+    { "title": "Piano Man", "artist": "Billy Joel" },
+    { "title": "Uptown Girl", "artist": "Billy Joel" },
+    { "title": "Born in the U.S.A.", "artist": "Bruce Springsteen" },
+    { "title": "Dancing in the Dark", "artist": "Bruce Springsteen" },
+    { "title": "What a Wonderful World", "artist": "Louis Armstrong" },
+    { "title": "Fly Me to the Moon", "artist": "Frank Sinatra" },
+    { "title": "My Way", "artist": "Frank Sinatra" },
+    { "title": "Can't Help Falling in Love", "artist": "Elvis Presley" },
+    { "title": "Jailhouse Rock", "artist": "Elvis Presley" },
+    { "title": "Stand by Me", "artist": "Ben E. King" },
+    { "title": "I Will Survive", "artist": "Gloria Gaynor" },
+    { "title": "Y.M.C.A.", "artist": "Village People" },
+    { "title": "Gimme! Gimme! Gimme!", "artist": "ABBA" },
+    { "title": "Mamma Mia", "artist": "ABBA" },
+    { "title": "Waterloo", "artist": "ABBA" },
+    { "title": "I Will Always Love You", "artist": "Whitney Houston" },
+    { "title": "All I Want for Christmas Is You", "artist": "Mariah Carey" },
+    { "title": "Last Christmas", "artist": "Wham!" },
+    { "title": "Wake Me Up Before You Go-Go", "artist": "Wham!" },
+    { "title": "Karma Chameleon", "artist": "Culture Club" },
+    { "title": "Sweet Dreams (Are Made of This)", "artist": "Eurythmics" },
+    { "title": "Total Eclipse of the Heart", "artist": "Bonnie Tyler" },
+    { "title": "Holding Out for a Hero", "artist": "Bonnie Tyler" },
+    { "title": "Never Gonna Give You Up", "artist": "Rick Astley" },
+    { "title": "Down Under", "artist": "Men at Work" },
+    { "title": "Sultans of Swing", "artist": "Dire Straits" },
+    { "title": "Money for Nothing", "artist": "Dire Straits" },
+    { "title": "Walk of Life", "artist": "Dire Straits" },
+    { "title": "Thunderstruck", "artist": "AC/DC" },
+    { "title": "You Shook Me All Night Long", "artist": "AC/DC" },
+    { "title": "Welcome to the Jungle", "artist": "Guns N' Roses" },
+    { "title": "Paradise City", "artist": "Guns N' Roses" },
+    { "title": "November Rain", "artist": "Guns N' Roses" },
+    { "title": "It's My Life", "artist": "Bon Jovi" },
+    { "title": "You Give Love a Bad Name", "artist": "Bon Jovi" },
+    { "title": "Master of Puppets", "artist": "Metallica" },
+    { "title": "Chop Suey!", "artist": "System of a Down" },
+    { "title": "Killing in the Name", "artist": "Rage Against the Machine" },
+    { "title": "Come as You Are", "artist": "Nirvana" },
+    { "title": "Californication", "artist": "Red Hot Chili Peppers" },
+    { "title": "By the Way", "artist": "Red Hot Chili Peppers" },
+    { "title": "Don't Look Back in Anger", "artist": "Oasis" },
+    { "title": "Seven Nation Army", "artist": "The White Stripes" },
+    { "title": "Take Me Out", "artist": "Franz Ferdinand" },
+    { "title": "Do I Wanna Know?", "artist": "Arctic Monkeys" },
+    { "title": "Yellow", "artist": "Coldplay" },
+    { "title": "Fix You", "artist": "Coldplay" },
+    { "title": "Clocks", "artist": "Coldplay" },
+    { "title": "One More Time", "artist": "Daft Punk" },
+    { "title": "Around the World", "artist": "Daft Punk" },
+    { "title": "Gangnam Style", "artist": "PSY" },
+    { "title": "Dragostea Din Tei", "artist": "O-Zone" },
+    { "title": "Blue (Da Ba Dee)", "artist": "Eiffel 65" },
+    { "title": "Barbie Girl", "artist": "Aqua" },
+    { "title": "Believe", "artist": "Cher" },
+    { "title": "Oops!... I Did It Again", "artist": "Britney Spears" },
+    { "title": "Bye Bye Bye", "artist": "*NSYNC" },
+    { "title": "Umbrella", "artist": "Rihanna" },
+    { "title": "Diamonds", "artist": "Rihanna" },
+    { "title": "Bad Romance", "artist": "Lady Gaga" },
+    { "title": "Shallow", "artist": "Lady Gaga" },
+    { "title": "Shake It Off", "artist": "Taylor Swift" },
+    { "title": "Blank Space", "artist": "Taylor Swift" },
+    { "title": "Cruel Summer", "artist": "Taylor Swift" },
+    { "title": "Anti-Hero", "artist": "Taylor Swift" },
+    { "title": "Thinking Out Loud", "artist": "Ed Sheeran" },
+    { "title": "Bad Habits", "artist": "Ed Sheeran" },
+    { "title": "Someone You Loved", "artist": "Lewis Capaldi" },
+    { "title": "As It Was", "artist": "Harry Styles" },
+    { "title": "Flowers", "artist": "Miley Cyrus" },
+    { "title": "Party in the U.S.A.", "artist": "Miley Cyrus" },
+    { "title": "Dynamite", "artist": "BTS" },
+    { "title": "Butter", "artist": "BTS" },
+    { "title": "APT.", "artist": "ROSÉ & Bruno Mars" },
+    { "title": "Die With A Smile", "artist": "Lady Gaga & Bruno Mars" },
+    { "title": "Espresso", "artist": "Sabrina Carpenter" },
+    { "title": "BIRDS OF A FEATHER", "artist": "Billie Eilish" },
+    { "title": "Sweater Weather", "artist": "The Neighbourhood" },
+    { "title": "Heat Waves", "artist": "Glass Animals" },
+    { "title": "STAY", "artist": "The Kid LAROI & Justin Bieber" },
+    { "title": "Believer", "artist": "Imagine Dragons" },
+    { "title": "Thunder", "artist": "Imagine Dragons" }
   ]
 }

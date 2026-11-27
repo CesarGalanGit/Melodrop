@@ -10,6 +10,7 @@ export function Header({ onShowHelp, onShowStats, onShowSettings }: HeaderProps)
   return (
     <header className="app-header">
       <a className="brand" href="/" aria-label="Melodrop: nueva canción">
+        <img className="brand-mark" src="/melodrop-icon.png" alt="" aria-hidden="true" />
         <span>MELODROP</span>
       </a>
       <nav aria-label="Utilidades">

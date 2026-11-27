@@ -225,19 +225,39 @@ async function findPreviewInItunes(
   candidate: CatalogSong,
 ): Promise<Song | null> {
   const searchTerm = `${candidate.artist} ${candidate.title}`
-  const country = candidate.market === 'es' ? 'ES' : undefined
-  const results = await queryItunes(searchTerm, 5, country, true)
-  
-  if (results.length === 0) return null
-  
-  // Prefer the requested artist so a similarly titled song never becomes the answer.
-  for (const song of results) {
-    if (!isRemixOrLive(song.trackName, song.collectionName) && artistMatches(candidate.artist, song.artistName)) {
-      return song
+  const findMatchingPreview = (songs: Song[]): Song | null => {
+    for (const track of songs) {
+      if (
+        track.previewUrl &&
+        !isRemixOrLive(track.trackName, track.collectionName) &&
+        artistMatches(candidate.artist, track.artistName)
+      ) {
+        return track
+      }
     }
+
+    return null
   }
 
-  return null
+  const findInCountry = async (country: 'ES' | 'US'): Promise<Song | null> => {
+    const initialResults = await queryItunes(searchTerm, 1, country, false)
+    const firstTrack = initialResults[0]
+
+    if (firstTrack?.previewUrl) {
+      return findMatchingPreview(initialResults)
+    }
+
+    // Some catalog entries omit the preview in their top result. In that case,
+    // a larger result set commonly exposes a playable compilation or remaster.
+    const fallbackResults = await queryItunes(searchTerm, 5, country, false)
+    return findMatchingPreview(fallbackResults)
+  }
+
+  const spanishResult = await findInCountry('ES')
+  if (spanishResult || candidate.market !== 'en') return spanishResult
+
+  // Historic English songs can be absent from the Spanish storefront.
+  return findInCountry('US')
 }
 
 export async function getRandomSong(

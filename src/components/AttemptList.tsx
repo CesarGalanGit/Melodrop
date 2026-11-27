@@ -18,9 +18,9 @@ export function AttemptList({ attempts, activeTurn }: AttemptListProps) {
             <span className="attempt-index">{index + 1}</span>
             <span className="attempt-time">{seconds}s</span>
             <span className="attempt-answer">
-              {attempt?.status === 'skipped' ? 'Turno saltado' : attempt?.label ? (
+              {attempt?.status === 'skipped' ? 'OMITIDO' : attempt?.label ? (
                 <><b>{attempt.label}</b><small>{attempt.artist}</small></>
-              ) : index === activeTurn ? 'Escuchando...' : '—'}
+              ) : index === activeTurn ? 'EN ESPERA' : 'VACÍO'}
             </span>
             <span className="attempt-state"><Icon size={17} aria-hidden="true" /></span>
           </li>
